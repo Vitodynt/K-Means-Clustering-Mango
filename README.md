@@ -137,8 +137,7 @@ Visualisasi:
 
 Grafik berikut digunakan untuk menentukan jumlah cluster optimal.
 
-![Elbow Method](<img width="713" height="470" alt="Elbow Method" src="https://github.com/user-attachments/assets/aae0fb66-a364-44a8-b85b-994fcca4adef" />
-)
+<img src="assets/Elbow%20Method.png" width="700">
 
 ---
 
@@ -146,8 +145,7 @@ Grafik berikut digunakan untuk menentukan jumlah cluster optimal.
 
 Hasil evaluasi clustering menggunakan Silhouette Score.
 
-![Silhouette Score](<img width="458" height="297" alt="Shilhouette Score" src="https://github.com/user-attachments/assets/5f6ca947-5f92-4dcf-a451-21a71dd13e38" />
-)
+<img src="assets/Shilhouette%20Score.png" width="500">
 
 ---
 
@@ -155,8 +153,7 @@ Hasil evaluasi clustering menggunakan Silhouette Score.
 
 Hasil pengelompokan mangga berdasarkan warna dan tingkat kematangan.
 
-![Cluster Result](<img width="863" height="420" alt="Visualisasi Cluster" src="https://github.com/user-attachments/assets/19a054c9-096a-4b8b-9aa5-e99822d62dc0" />
-)
+<img src="assets/Visualisasi%20Cluster.png" width="800">
 
 ---
 
