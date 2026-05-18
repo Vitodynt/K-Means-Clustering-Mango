@@ -130,3 +130,39 @@ Visualisasi:
 - jumlah gambar matang dan mentah
 
 ---
+
+# 📊 Output Project
+
+## 1. Grafik Elbow Method
+
+Grafik berikut digunakan untuk menentukan jumlah cluster optimal.
+
+![Elbow Method](<img width="713" height="470" alt="Elbow Method" src="https://github.com/user-attachments/assets/aae0fb66-a364-44a8-b85b-994fcca4adef" />
+)
+
+---
+
+## 2. Nilai Silhouette Score
+
+Hasil evaluasi clustering menggunakan Silhouette Score.
+
+![Silhouette Score](<img width="458" height="297" alt="Shilhouette Score" src="https://github.com/user-attachments/assets/5f6ca947-5f92-4dcf-a451-21a71dd13e38" />
+)
+
+---
+
+## 3. Visualisasi Cluster
+
+Hasil pengelompokan mangga berdasarkan warna dan tingkat kematangan.
+
+![Cluster Result](<img width="863" height="420" alt="Visualisasi Cluster" src="https://github.com/user-attachments/assets/19a054c9-096a-4b8b-9aa5-e99822d62dc0" />
+)
+
+---
+
+## 4. Tabel Jumlah Mangga
+
+| Status | Jumlah Gambar |
+|--------|---------------|
+| Matang | 475 |
+| Mentah | 20 |
